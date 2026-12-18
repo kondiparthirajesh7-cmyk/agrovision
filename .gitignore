@@ -1,0 +1,30 @@
+# Virtual environments & env secrets
+venv/
+.venv/
+.env
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Data, models, databases, & experiment tracking
+data/
+models/*.keras
+models/*.h5
+*.db
+*.sqlite
+*.sqlite3
+corrections/
+mlruns/
+logs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
