@@ -1,0 +1,37 @@
+[
+  {
+    "filename": "sample_healthy.jpg",
+    "label": "Tomato___healthy",
+    "title": "Healthy leaf",
+    "caption": "Uniform green lamina, no lesions",
+    "source": "Procedural demo illustration (CC0 / AgroVision generated)"
+  },
+  {
+    "filename": "sample_early_blight.jpg",
+    "label": "Tomato___Early_blight",
+    "title": "Early blight",
+    "caption": "Dark concentric ring spots",
+    "source": "Procedural demo illustration (CC0 / AgroVision generated)"
+  },
+  {
+    "filename": "sample_late_blight.jpg",
+    "label": "Tomato___Late_blight",
+    "title": "Late blight",
+    "caption": "Large water-soaked dark blotches",
+    "source": "Procedural demo illustration (CC0 / AgroVision generated)"
+  },
+  {
+    "filename": "sample_septoria.jpg",
+    "label": "Tomato___Septoria_leaf_spot",
+    "title": "Septoria spot",
+    "caption": "Many small dark-rimmed spots",
+    "source": "Procedural demo illustration (CC0 / AgroVision generated)"
+  },
+  {
+    "filename": "sample_yellow_curl.jpg",
+    "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "title": "Yellow leaf curl",
+    "caption": "Marginal chlorosis & yellowing",
+    "source": "Procedural demo illustration (CC0 / AgroVision generated)"
+  }
+]
