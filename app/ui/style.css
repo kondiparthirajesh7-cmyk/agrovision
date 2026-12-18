@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap");
+
+:root {
+  --agro-primary: #2E7D32;
+  --agro-primary-soft: rgba(46, 125, 50, 0.10);
+  --agro-border: rgba(46, 125, 50, 0.22);
+  --agro-shadow: 0 4px 18px rgba(24, 36, 25, 0.06);
+  --agro-radius: 14px;
+}
+
+.agro-hero-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  background: linear-gradient(135deg, rgba(46, 125, 50, 0.12) 0%, rgba(129, 199, 132, 0.08) 100%);
+  border: 1px solid var(--agro-border);
+  border-radius: var(--agro-radius);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--agro-shadow);
+}
+
+.agro-hero-copy {
+  flex: 1 1 auto;
+}
+
+.agro-hero-art {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agro-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #2E7D32;
+  background: rgba(46, 125, 50, 0.12);
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.45rem;
+}
+
+.agro-hero-sub {
+  margin: 0.25rem 0 0 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.agro-empty-box {
+  border: 1px dashed var(--agro-border);
+  border-radius: var(--agro-radius);
+  background: var(--agro-primary-soft);
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  margin: 0.75rem 0;
+}
+
+.agro-empty-title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.agro-empty-msg {
+  font-size: 0.94rem;
+  opacity: 0.88;
+  margin: 0;
+}
+
+.agro-footer {
+  margin-top: 2rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--agro-border);
+  font-size: 0.84rem;
+  opacity: 0.85;
+}
+
+@media (prefers-color-scheme: dark) {
+  .agro-hero-eyebrow {
+    color: #81C784;
+    background: rgba(129, 199, 132, 0.16);
+  }
+}
+
+@media (max-width: 640px) {
+  .agro-hero-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.95rem 1rem;
+    gap: 0.75rem;
+  }
+  .agro-hero-art {
+    display: none;
+  }
+  .agro-empty-box {
+    padding: 1.25rem 0.9rem;
+  }
+  .agro-footer {
+    margin-top: 1.25rem;
+    font-size: 0.8rem;
+  }
+}
