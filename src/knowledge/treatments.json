@@ -1,0 +1,257 @@
+{
+  "Tomato___Bacterial_spot": {
+    "display_name": "Tomato Bacterial Spot",
+    "pathogen": "Bacterium (Xanthomonas spp.)",
+    "severity": "High",
+    "about": "Bacterial spot thrives in warm, humid weather and spreads rapidly via rain splash, overhead irrigation, and contaminated tools or seed.",
+    "symptoms": [
+      "Small, water-soaked, dark brown to black circular spots on leaves, sometimes with yellow halos.",
+      "Lesions may coalesce, causing leaf yellowing and premature defoliation."
+    ],
+    "organic_treatment": [
+      "Prune and destroy heavily infected lower leaves immediately; never work in wet foliage.",
+      "Apply OMRI-listed copper octanoate or Bacillus-based bio-bactericides early at first symptom."
+    ],
+    "chemical_treatment": [
+      "Apply fixed copper bactericides (e.g., copper hydroxide) tank-mixed per local extension guidance.",
+      "Repeat at 7-10 day intervals during wet periods, observing pre-harvest intervals."
+    ],
+    "treatment": [
+      "Remove and destroy heavily infected lower leaves; avoid working among wet plants.",
+      "Apply copper-based bactericides (e.g., copper hydroxide) per local label guidance early in disease progression."
+    ],
+    "prevention": [
+      "Use certified pathogen-free seeds or hot-water treated seed.",
+      "Switch to drip irrigation instead of overhead watering and rotate crops for 2-3 years."
+    ]
+  },
+  "Tomato___Early_blight": {
+    "display_name": "Tomato Early Blight",
+    "pathogen": "Fungus (Alternaria solani)",
+    "severity": "Moderate to High",
+    "about": "Early blight is a common fungal disease that overwinters in soil debris and typically starts on older lower leaves before moving upward.",
+    "symptoms": [
+      "Dark brown lesions with characteristic concentric 'bullseye' target rings on older lower leaves.",
+      "Surrounding tissue often turns yellow before leaves drop."
+    ],
+    "organic_treatment": [
+      "Strip affected lower leaves and dispose of them off-site (do not compost).",
+      "Spray copper fungicide or neem/Bacillus subtilis biofungicide thoroughly on both leaf surfaces."
+    ],
+    "chemical_treatment": [
+      "Apply protectant fungicides (chlorothalonil or mancozeb) or targeted strobilurins (azoxystrobin) per label.",
+      "Rotate FRAC fungicide groups to prevent resistance."
+    ],
+    "treatment": [
+      "Prune affected lower foliage and dispose of debris away from the field (do not compost).",
+      "Apply an approved protectant or systemic fungicide (e.g., chlorothalonil, mancozeb, or azoxystrobin) per extension guidelines."
+    ],
+    "prevention": [
+      "Mulch soil surface to prevent rain splash of soil-borne spores onto lower leaves.",
+      "Maintain adequate plant spacing and balanced nitrogen/potassium nutrition."
+    ]
+  },
+  "Tomato___Late_blight": {
+    "display_name": "Tomato Late Blight",
+    "pathogen": "Oomycete (Phytophthora infestans)",
+    "severity": "Critical",
+    "about": "Late blight is a fast-moving oomycete pathogen favored by cool, wet weather that can defoliate entire tomato plantings within days.",
+    "symptoms": [
+      "Large, irregular water-soaked pale-green to dark-brown blotches expanding rapidly across leaves and stems.",
+      "White downy mold growth often visible on leaf undersides in cool, humid weather."
+    ],
+    "organic_treatment": [
+      "Immediately pull and bag severely infected plants to halt airborne sporangia spread.",
+      "Apply preventive copper sprays on surrounding healthy foliage before rain events."
+    ],
+    "chemical_treatment": [
+      "Apply oomycete-specific fungicides (e.g., fluopicolide, mandipropamid, or cymoxanil) per local extension guidance.",
+      "Treat neighboring unaffected plants promptly when regional blight alerts are active."
+    ],
+    "treatment": [
+      "Act immediately: remove and bag infected plants to stop rapid airborne spore spread.",
+      "Apply oomycete-specific fungicides recommended by your local agricultural extension."
+    ],
+    "prevention": [
+      "Plant resistant cultivars and ensure maximum airflow with wide spacing and staking.",
+      "Avoid overhead irrigation late in the day and monitor local blight forecasts."
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "display_name": "Tomato Leaf Mold",
+    "pathogen": "Fungus (Passalora fulva)",
+    "severity": "Moderate",
+    "about": "Leaf mold occurs predominantly in greenhouses, high tunnels, and dense canopies when relative humidity remains above 85%.",
+    "symptoms": [
+      "Pale green or yellowish blotches on the upper leaf surface.",
+      "Olive-green to velvety brown spore patches directly underneath on the lower leaf surface."
+    ],
+    "organic_treatment": [
+      "Open vents, run circulation fans, and prune suckers to drop humidity below 85%.",
+      "Remove infected lower leaves and apply potassium bicarbonate or copper sprays."
+    ],
+    "chemical_treatment": [
+      "Apply labeled greenhouse-approved fungicides (e.g., difenoconazole or chlorothalonil where permitted).",
+      "Ensure spray coverage reaches the underside of lower and mid-canopy leaves."
+    ],
+    "treatment": [
+      "Improve greenhouse or canopy ventilation immediately to drop relative humidity below 85%.",
+      "Remove lower infected leaves and apply an approved fungicide if spread persists."
+    ],
+    "prevention": [
+      "Use resistant tomato hybrids in greenhouses/high tunnels.",
+      "Water at the soil line in the morning and sanitize stakes/trellises between seasons."
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "display_name": "Tomato Septoria Leaf Spot",
+    "pathogen": "Fungus (Septoria lycopersici)",
+    "severity": "Moderate to High",
+    "about": "Septoria leaf spot causes heavy lower-leaf loss during warm, rainy stretches, exposing fruit to sunscald even though fruit itself is rarely infected.",
+    "symptoms": [
+      "Numerous small circular spots (2-3 mm) with dark brown borders and tan/gray centers.",
+      "Tiny black pinpoint fruiting bodies (pycnidia) visible in the center of mature spots."
+    ],
+    "organic_treatment": [
+      "Remove spotted lower leaves upward from the base and sanitize shears with 70% alcohol.",
+      "Apply organic copper or sulfur sprays on a 7-day wet-weather schedule."
+    ],
+    "chemical_treatment": [
+      "Apply labeled protectant fungicides (chlorothalonil or mancozeb) every 7-10 days during wet weather.",
+      "Maintain coverage on new upper growth as the season progresses."
+    ],
+    "treatment": [
+      "Strip off infected lower leaves starting from the base upward and sanitize pruning tools.",
+      "Apply labeled protectant fungicides on a 7-10 day schedule during wet weather."
+    ],
+    "prevention": [
+      "Stake or cage plants off the ground and apply organic mulch beneath canopies.",
+      "Eliminate solanaceous weeds (e.g., nightshade) and rotate out of tomatoes for 3 years."
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "display_name": "Two-Spotted Spider Mite Infestation",
+    "pathogen": "Pest (Tetranychus urticae)",
+    "severity": "Moderate",
+    "about": "Spider mites are tiny sap-feeding arachnids that multiply explosively in hot, dry, dusty conditions and cause stippled, bronzed foliage.",
+    "symptoms": [
+      "Fine yellow or white stippling speckles across upper leaf surfaces, giving a bronzed look.",
+      "Fine silk webbing on leaf undersides and along stems during hot, dry conditions."
+    ],
+    "organic_treatment": [
+      "Dislodge mites with a firm water spray directed at leaf undersides, then apply insecticidal soap or neem oil.",
+      "Release predatory mites (Phytoseiulus persimilis) in protected cultivation."
+    ],
+    "chemical_treatment": [
+      "If threshold is exceeded, apply a selective miticide (e.g., abamectin or bifenazate) per label instructions.",
+      "Avoid broad-spectrum pyrethroids, which kill beneficial predatory mites and cause flare-ups."
+    ],
+    "treatment": [
+      "Spray leaf undersides firmly with water or apply insecticidal soap / horticultural neem oil.",
+      "Release predatory mites (Phytoseiulus persimilis) in greenhouse environments."
+    ],
+    "prevention": [
+      "Avoid water stress and dusty conditions, which accelerate mite reproduction.",
+      "Avoid broad-spectrum pyrethroid insecticides that kill natural mite predators."
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "display_name": "Tomato Target Spot",
+    "pathogen": "Fungus (Corynespora cassiicola)",
+    "severity": "Moderate",
+    "about": "Target spot favors warm, humid canopies and forms concentric necrotic lesions on leaves that can resemble Early Blight without a magnifying lens.",
+    "symptoms": [
+      "Small pinpoint brown spots enlarging into circular lesions with faint concentric rings and yellow halos.",
+      "Severe infection causes rapid leaf necrosis in warm, humid canopies."
+    ],
+    "organic_treatment": [
+      "Prune dense inner/lower foliage to improve airflow and remove heavily spotted leaves.",
+      "Apply copper-based or biological protectants before canopy closure."
+    ],
+    "chemical_treatment": [
+      "Apply labeled broad-spectrum or QoI/SDHI fungicides rotated across FRAC groups.",
+      "Follow local extension spray intervals during warm humid weather."
+    ],
+    "treatment": [
+      "Prune dense lower foliage to increase airflow and remove heavily spotted leaves.",
+      "Use labeled broad-spectrum fungicides rotated across modes of action."
+    ],
+    "prevention": [
+      "Avoid excessive nitrogen fertilization that creates overly dense foliage.",
+      "Rotate crops and remove post-harvest plant residue promptly."
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "display_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "pathogen": "Virus (Begomovirus, whitefly-transmitted)",
+    "severity": "Critical",
+    "about": "TYLCV is transmitted persistently by the silverleaf whitefly (Bemisia tabaci) and stunts young plants severely if infected before flowering.",
+    "symptoms": [
+      "Upward cupping/curling of young leaves with pronounced yellowing along leaf margins and interveinal areas.",
+      "Stunted plant growth and severe flower drop."
+    ],
+    "organic_treatment": [
+      "No chemical cure exists for viral infection; rogue and bag symptomatic plants early to protect neighbors.",
+      "Deploy yellow sticky traps and spray horticultural oil or insecticidal soap to suppress whiteflies."
+    ],
+    "chemical_treatment": [
+      "Target the whitefly vector using selective systemic/translaminar insecticides (e.g., pymetrozine or flupyradifurone) per local guidance.",
+      "Rotate modes of action to preserve pollinator safety and prevent whitefly resistance."
+    ],
+    "treatment": [
+      "No chemical cure exists for viral infection; rogue and bag symptomatic plants early to protect healthy neighbors.",
+      "Control silverleaf whitefly vectors using yellow sticky traps and approved insecticidal soaps/oils."
+    ],
+    "prevention": [
+      "Plant TYLCV-resistant varieties and use fine-mesh insect exclusion netting on nurseries.",
+      "Use reflective silver mulch to deter whitefly landing."
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "display_name": "Tomato Mosaic Virus (ToMV)",
+    "pathogen": "Virus (Tobamovirus)",
+    "severity": "High",
+    "about": "ToMV is an extraordinarily stable contact-transmitted virus spread on hands, pruning shears, stakes, and contaminated tobacco products.",
+    "symptoms": [
+      "Light and dark green mottled 'mosaic' pattern on leaves, sometimes with fern-like narrowing.",
+      "Distorted foliage and uneven fruit ripening."
+    ],
+    "organic_treatment": [
+      "No spray cures viral infection; carefully rogue infected plants without brushing healthy neighbors.",
+      "Wash hands with soap and disinfect pruning tools in 10% skim milk or trisodium phosphate (TSP)."
+    ],
+    "chemical_treatment": [
+      "Chemical fungicides/bactericides have no effect on ToMV.",
+      "Use registered virucidal/oxidizing greenhouse disinfectants between crop cycles."
+    ],
+    "treatment": [
+      "No cure is available; remove infected plants immediately and wash hands/tools thoroughly.",
+      "Disinfect tools with 10% household bleach or trisodium phosphate (TSP) solution between plants."
+    ],
+    "prevention": [
+      "Select ToMV-resistant cultivars and certified clean seed.",
+      "Prohibit tobacco handling near crops and sanitize greenhouse benches rigorously."
+    ]
+  },
+  "Tomato___healthy": {
+    "display_name": "Healthy Tomato Leaf",
+    "pathogen": "None (Healthy)",
+    "severity": "None",
+    "about": "No disease or pest signatures were detected; leaf color and lamina structure appear consistent with healthy tomato foliage.",
+    "symptoms": [
+      "Uniform green coloration without necrotic spots, chlorotic halos, or curling."
+    ],
+    "organic_treatment": [
+      "No organic intervention needed; maintain balanced compost mulch and routine scouting every 3-5 days."
+    ],
+    "chemical_treatment": [
+      "No chemical sprays required."
+    ],
+    "treatment": [
+      "No disease treatment required. Continue routine scouting every 3-5 days."
+    ],
+    "prevention": [
+      "Maintain consistent morning root-zone irrigation, balanced fertilization, and good airflow."
+    ]
+  }
+}
