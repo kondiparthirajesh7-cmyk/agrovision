@@ -1,0 +1,31 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.coverage.run]
+source = ["src"]
+omit = [
+    "tests/*",
+    "**/__init__.py",
+]
+
+[tool.coverage.report]
+show_missing = true
+precision = 1
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["venv", ".venv", "data", "models", "corrections", "reports", "logs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"app/**/*.py" = ["E402"]
+"src/data/eda.py" = ["E402"]
+"src/training/train.py" = ["E402"]
+"src/training/tracker.py" = ["E402"]
+"src/evaluation/calibration.py" = ["E402"]
+"src/evaluation/metrics.py" = ["E402"]
