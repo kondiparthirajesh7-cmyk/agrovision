@@ -1,0 +1,87 @@
+project:
+  name: "AgroVision"
+  version: "0.1.0"
+  seed: 42
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_splits: "data/splits"
+  models_dir: "models"
+  reports_dir: "reports"
+  experiments_csv: "reports/experiments.csv"
+  logs_dir: "logs"
+  db_path: "data/agrovision.db"
+  uploads_dir: "data/uploads"
+  corrections_dir: "corrections"
+  treatments_path: "src/knowledge/treatments.json"
+
+data:
+  image_size: [224, 224]
+  channels: 3
+  batch_size: 32
+  shuffle_buffer_size: 1000
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  target_class_prefix: "Tomato"
+
+augmentation:
+  horizontal_flip: true
+  vertical_flip: true
+  rotation_factor: 0.15
+  zoom_factor: 0.15
+  brightness_delta: 0.15
+  contrast_range: [0.85, 1.15]
+
+eda:
+  samples_per_class: 3
+  figure_dpi: 150
+
+model:
+  baseline:
+    conv_filters: [32, 64, 128]
+    kernel_size: 3
+    dense_units: 128
+    dropout_rate: 0.30
+  transfer:
+    backbone: "MobileNetV2"
+    weights: "imagenet"
+    dense_units: 128
+    dropout_rate: 0.30
+    unfreeze_last_n_layers: 30
+    use_class_weights: true
+
+training:
+  epochs_baseline: 15
+  epochs_transfer_head: 10
+  epochs_transfer_finetune: 15
+  learning_rate_baseline: 0.001
+  learning_rate_transfer_head: 0.001
+  learning_rate_transfer_finetune: 0.0001
+  early_stopping_patience: 5
+  reduce_lr_patience: 3
+  reduce_lr_factor: 0.5
+
+inference:
+  confidence_threshold: 0.60
+  top_k: 3
+  allowed_extensions: [".jpg", ".jpeg", ".png"]
+  max_image_mb: 10
+
+evaluation:
+  ece_bins: 10
+  gradcam_alpha: 0.40
+  gradcam_samples: 6
+  error_grid_max: 9
+
+memory:
+  auto_approve_feedback: false
+  min_approved_corrections: 5
+  replay_ratio: 2.0
+  retrain_epochs: 5
+  retrain_learning_rate: 0.00005
+
+logging:
+  level: "INFO"
+  log_file: "logs/agrovision.log"
