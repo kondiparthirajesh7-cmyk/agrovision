@@ -1,0 +1,24 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-yaml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-added-large-files
+        args: ["--maxkb=2048"]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.8.0
+    hooks:
+      - id: ruff
+        args: ["--fix"]
+
+  - repo: local
+    hooks:
+      - id: pytest-fast-smoke
+        name: pytest fast unit tests (config, data, inference, db)
+        entry: pytest tests/test_phase1_setup.py tests/test_phase10_memory_db.py tests/test_phase11_feedback.py tests/test_phase14_quality.py -q
+        language: system
+        pass_filenames: false
+        always_run: true
